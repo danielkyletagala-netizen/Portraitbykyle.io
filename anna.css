@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    padding: 0px;
+    background: #000;
+}
+p {
+    font-size: 12;
+    line-height: 10px;
+    text-align: center;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background: url(anna.jpg) no-repeat center /cover;
+    background-attachment: fixed;
+    -webkit-background-clip: text;
+     /* -webkit-text-fill-center: transparent; */
+    background-clip: text;
+    /* -webkit-text-fill-color: transparent;
+    color: transparent; */
+}
